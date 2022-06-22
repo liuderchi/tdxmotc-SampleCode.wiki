@@ -1,0 +1,3 @@
+- https://www.facebook.com/groups/LASSnet/permalink/3159684744282114/
+- https://blog.jiatool.com/posts/tdx_python/
+- https://tdx.transportdata.tw/api-service/swagger 
